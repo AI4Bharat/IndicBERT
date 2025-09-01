@@ -173,3 +173,6 @@ datasets
 
 fine-tuning/*/output
 fine-tuning/*/wandb
+
+# Claude Code settings
+.claude/*
